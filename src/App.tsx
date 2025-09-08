@@ -14,6 +14,8 @@ import BlogLayout from "./Layout/BlogLayout";
 import BlogsPage1 from "./components/Blogs/BlogsPage1";
 import Blog1 from "./blogs/Blog1";
 import Blog2 from "./blogs/Blog2";
+import Poems from "./page/Poems";
+import Tokenomics from "./page/Tokenomics";
 
 
 const router = createBrowserRouter([
@@ -36,6 +38,14 @@ const router = createBrowserRouter([
       {
         path: '/aboutus',
         element: <AboutUs />
+      },
+      {
+        path: '/poetry',
+        element: <Poems />
+      },
+      {
+        path: '/tokenomics',
+        element: <Tokenomics />
       },
       {
         path: "*",

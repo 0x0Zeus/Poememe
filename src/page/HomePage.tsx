@@ -1,11 +1,13 @@
 import Hero from "@/components/Home/Hero"
 import LatestNews from "@/components/Home/LatestNews"
+import Poetry from "@/components/Home/Poetry"
 import Posts from "@/components/Home/Posts"
 
 const HomePage = () => {
   return (
     <div className="font-inter">
       <Hero />
+      <Poetry />
       <LatestNews />
       <Posts />
     </div>

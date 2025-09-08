@@ -23,11 +23,27 @@ function Header() {
     },
     {
       label: (
+        <Link to={"/poetry"} className="text-base">
+          Poetry
+        </Link>
+      ),
+      key: "1",
+    },
+    {
+      label: (
+        <Link to={"/tokenomics"} className="text-base">
+          Tokenomics
+        </Link>
+      ),
+      key: "2",
+    },
+    {
+      label: (
         <Link to={"/aboutus"} className="text-base">
           About Us
         </Link>
       ),
-      key: "1",
+      key: "3",
     },
     {
       label: (
@@ -35,7 +51,7 @@ function Header() {
           Contact Us
         </Link>
       ),
-      key: "2",
+      key: "4",
     },
     {
       type: "divider",
@@ -46,7 +62,7 @@ function Header() {
           Subscribe
         </button>
       ),
-      key: "3",
+      key: "5",
     },
   ];
 
@@ -69,12 +85,24 @@ function Header() {
             </Link>
 
             {/* Desktop Navigation */}
-            <ul className="hidden h-12 items-center rounded-full border border-[#E2E8FF]/10 p-1 font-spaceGrotesk md:flex ">
+            <ul className="hidden h-12 items-center rounded-full border border-[#E2E8FF]/10 p-1 font-spaceGrotesk lg:flex ">
               <Link
                 to="/blogs"
                 className="text-nowrap flex h-full items-center justify-center whitespace-nowrap rounded-full px-4 text-sm font-medium text-[#171717] transition-colors duration-300 ease-in-out hover:bg-white hover:text-black"
               >
                 <li className="flex h-full items-center">Feature Article</li>
+              </Link>
+              <Link
+                to="/poetry"
+                className="text-nowrap flex h-full items-center justify-center whitespace-nowrap rounded-full px-4 text-sm font-medium text-[#171717] transition-colors duration-300 ease-in-out hover:bg-white hover:text-black"
+              >
+                <li className="flex h-full items-center">Poetry</li>
+              </Link>
+              <Link
+                to="/tokenomics"
+                className="text-nowrap flex h-full items-center justify-center whitespace-nowrap rounded-full px-4 text-sm font-medium text-[#171717] transition-colors duration-300 ease-in-out hover:bg-white hover:text-black"
+              >
+                <li className="flex h-full items-center">Tokenomics</li>
               </Link>
               <Link
                 to="/aboutus"
@@ -91,7 +119,7 @@ function Header() {
             </ul>
             <div className="flex items-center gap-5">
               {/* Desktop Subscribe Button */}
-              <div className="hidden h-12 w-[150px] rounded-lg bg-gradient-to-b from-[#0f0f0f] to-[#0f0f0f50] p-[1px] md:block">
+              <div className="hidden h-12 w-[150px] rounded-lg bg-gradient-to-b from-[#0f0f0f] to-[#0f0f0f50] p-[1px] lg:block">
                 <div className="h-full w-full rounded-[7px] bg-gradient-to-t from-[#0f0f0f] to-[#939393] p-[1px]">
                   <button
                     type="button"
@@ -104,14 +132,14 @@ function Header() {
               </div>
               <Link
                 to="https://x.com/ArtsTrader"
-                className="hover:text-white max-md:hidden"
+                className="hover:text-white max-lg:hidden"
               >
                 <FaXTwitter size={24} />
               </Link>
             </div>
 
             {/* Mobile Dropdown Menu */}
-            <div className="md:hidden flex gap-5 items-center">
+            <div className="flex items-center gap-5 lg:hidden">
               <Link to="https://x.com/ArtsTrader" className="hover:text-white">
                 <FaXTwitter size={24} />
               </Link>

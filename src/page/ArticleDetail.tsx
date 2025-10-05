@@ -44,15 +44,15 @@ const ArticleDetail = () => {
 
   return (
     <>
-      <div className="container px-4 md:px-0">
+      <div className="container px-4 md:px-0 text-white">
         <div className="mb-3 mt-[100px] md:mt-[180px] text-xl md:text-2xl lg:text-4xl font-bold">
           {detailData?.title}
         </div>
         <div className="my-4 md:my-5 flex items-center text-base md:text-xl text-[#FFFFFF]/80">
           <span className="pr-2">By :</span>
-          <span className="pr-2 font-bold">TrdARTS.com</span>
+          <span className="pr-2 font-bold">Poememe.com</span>
           <div className="h-5 w-5 md:h-6 md:w-6 overflow-hidden rounded-[50%]">
-            <img src="/icons/icon.png" className="h-5 w-5 md:h-6 md:w-6" alt="author icon"></img>
+            <img src="/icons/logo.png" className="h-5 w-5 md:h-6 md:w-6" alt="author icon"></img>
           </div>
         </div>
         <div className="mb-3 text-[14px] md:text-[18px] text-[#FFFFFF]/80">

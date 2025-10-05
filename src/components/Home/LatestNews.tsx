@@ -38,21 +38,21 @@ const LatestNews = () => {
   };
 
   return (
-    <div className="container mx-auto px-4 mb-[60px] md:mb-[90px] lg:mb-[135px] mt-[60px] md:mt-[80px] lg:mt-[102px]">
+    <div className="container mx-auto px-4 mb-[60px] md:mb-[90px] lg:mb-[135px] mt-[60px] md:mt-[80px] lg:mt-[102px] text-white">
       <h1 className="font-blackOpsOne text-4xl sm:text-5xl md:text-6xl lg:text-[80px] leading-none">Latest</h1>
-      <div className="h-[2px] md:h-[3px] w-[80px] md:w-[132px] bg-[#0f0f0f]"></div>
+      <div className="h-[2px] md:h-[3px] w-[80px] md:w-[132px] bg-[#ffffff]"></div>
       <div className="mt-6 md:mt-8 grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
         <div className="flex flex-col items-start justify-between md:pr-10 space-y-4 md:space-y-0">
-          <p className="text-base md:text-xl leading-[32px] md:leading-[40px] text-black">
+          <p className="text-base md:text-xl leading-[32px] md:leading-[40px] text-white">
             {mostPopularArticle.mdate}
           </p>
-          <h3 className="text-2xl md:text-3xl lg:text-4xl font-bold text-black">
+          <h3 className="text-2xl md:text-3xl lg:text-4xl font-bold text-white">
             {mostPopularArticle.title}
           </h3>
-          <p className="line-clamp-3 text-base md:text-xl text-black">
+          <p className="line-clamp-3 text-base md:text-xl text-white">
             {mostPopularArticle.summary}
           </p>
-          <div className="w-[60px] md:w-[84px] border-t border-[#0f0f0f]/60 py-4 md:py-5 text-center">
+          <div className="w-[60px] md:w-[84px] border-t border-[#ffffff] py-4 md:py-5 text-center">
             <button className="rounded-lg hover:scale-105" onClick={handleViewDetails}>
               <FaArrowRightLong size={30} className="md:w-[40px] md:h-[40px]" />
             </button>
@@ -61,7 +61,7 @@ const LatestNews = () => {
         <img
           // src="/images/sample.png"
           src={mostPopularArticle.img_url}
-          className="w-full rounded-xl md:rounded-3xl"
+          className="w-full rounded-xl md:rounded-3xl max-w-[400px]"
           alt="Latest news article"
         />
       </div>

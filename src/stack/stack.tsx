@@ -1,2 +1,2 @@
-export const basic_url = `https://artsch.ngrok.app/api/v1/`
+export const basic_url = `https://poememe.ngrok.app/api/v1/`
 

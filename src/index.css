@@ -13,7 +13,7 @@ body {
   overflow-x: hidden;
   /*  overflow-y: auto; */
   /* background-color: #06070a; */
-  color: #171717;
+  color: #30da5c;
 }
 
 @tailwind base;
@@ -56,6 +56,19 @@ body {
   background-image: url("/images/hero-bg.png");
   background-repeat: no-repeat;
   background-size: cover;
+}
+
+.main-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5); /* adjust darkness */
+  z-index: 0;
+}
+
+.main-bg > * {
+  position: relative;
+  z-index: 1; /* ensure content is above overlay */
 }
 
 .logo-bg {

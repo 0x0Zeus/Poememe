@@ -1,12 +1,16 @@
 const Hero = () => {
   return (
-    <div className="main-bg pb-[60px] md:pb-[90px] lg:pb-[135px] pt-[120px] lg:pt-[186px]">
-      <div className="container mx-auto px-4 text-center space-y-3 md:space-y-5">
-        <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[56px] font-black leading-tight">
-          Welcome to Arts Exchange
+    <div className="main-bg relative pb-[60px] pt-[120px] text-white md:pb-[90px] lg:pb-[135px] lg:pt-[186px]">
+      {/* Dark overlay */}
+      <div className="absolute inset-0 bg-black/50"></div>
+
+      {/* Content */}
+      <div className="container relative mx-auto space-y-3 px-4 text-center md:space-y-5">
+        <h1 className="text-3xl font-black leading-tight sm:text-4xl md:text-5xl lg:text-[56px]">
+          Welcome to Poememe
         </h1>
-        <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-[32px] font-bold leading-tight">
-          Where Timeless Art Lives On
+        <h2 className="text-xl font-bold leading-tight sm:text-2xl md:text-3xl lg:text-[32px]">
+          Poems Live Forever on the Blockchain
         </h2>
       </div>
     </div>

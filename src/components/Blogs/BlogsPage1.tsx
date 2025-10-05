@@ -2,7 +2,7 @@ import { NavLink } from "react-router-dom";
 
 const BlogsPage1 = () => {
   return (
-    <div className="flex justify-center">
+    <div className="flex justify-center text-white">
       <div className="flex w-[80%] max-w-[800px] flex-col gap-5">
         <NavLink to="/blogs/1">
           <div className="grid items-center grid-cols-4 gap-10 px-5">

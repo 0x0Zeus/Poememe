@@ -105,15 +105,19 @@ const Posts = () => {
     searchFunction();
   }, [category, pgNumber, pgSize]);
 
+  useEffect(() => {
+    console.log("alldata", allData)
+  }, [allData])
+
   return (
-    <div className="container mx-auto mb-[60px] mt-[60px] px-4 md:mb-[90px] md:mt-[80px] lg:mb-[135px] lg:mt-[102px]">
+    <div className="container mx-auto mb-[60px] mt-[60px] px-4 md:mb-[90px] md:mt-[80px] lg:mb-[135px] lg:mt-[102px] text-white">
       <div className="flex flex-col items-start justify-between gap-8 lg:flex-row">
         <div className="w-full lg:w-auto">
           <h1 className="font-blackOpsOne text-4xl leading-none sm:text-5xl md:text-6xl lg:text-[80px]">
             Posts
           </h1>
-          <div className="h-[2px] w-[80px] bg-[#0f0f0f] md:h-[3px] md:w-[132px]"></div>
-          <div className="flex flex-col items-center gap-4 px-4 py-5 md:gap-6 md:px-5 lg:gap-10">
+          <div className="h-[2px] w-[80px] bg-[#ffffff] md:h-[3px] md:w-[132px]"></div>
+          <div className="flex max-md:flex-col items-center gap-4 px-4 py-5 md:gap-6 md:px-5 lg:gap-10">
             <div className="relative w-full md:w-[200px]">
               <input
                 id="search-bar"

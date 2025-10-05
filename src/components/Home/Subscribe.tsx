@@ -29,12 +29,12 @@ const Subscribe = () => {
 
   return (
     <>
-      <div className="subscribe-bg font-spaceGrotesk">
+      <div className="subscribe-bg font-spaceGrotesk backdrop-blur-3xl">
         <div className="container mx-auto">
           <div className="mx-auto max-w-[640px] space-y-6 px-4 py-[80px] text-center md:px-0">
             
             <h1 className="text-3xl font-black text-[#FFFFFF]/80 md:text-5xl">
-              Subscribe to Trade Arts
+              Subscribe to Poememe
             </h1>
             <p className="text-lg text-[#FFFFFF]/60 md:text-xl">
               Sign up to our newsletter to receive timely market updates and

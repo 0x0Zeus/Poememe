@@ -5,7 +5,7 @@ import { Outlet } from "react-router";
 
 const Layout: FC = () => {
   return (
-    <div className="flex min-h-screen w-full select-none flex-col bg-[#f6f6f6] font-inter">
+    <div className="flex min-h-screen w-full select-none flex-col bg-[#030303] font-inter">
       <Header />
       <main id="main" className="w-full">
         <Outlet />
